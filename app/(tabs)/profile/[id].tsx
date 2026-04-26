@@ -119,7 +119,7 @@ const styles = StyleSheet.create({
   headerAvatarContainer: {
     position: 'absolute',
     alignItems: 'center',
-        top: 0,
+        top: '5%',
         left: '60%',
         right: 0,
         bottom: 0,
