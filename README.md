@@ -1,8 +1,47 @@
-# Welcome to your Expo app 👋
+# AD340: Mobile Application Development
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Table of Contents
+
+1. [Objective](#objective)
+2. [Instruction](#instruction)
+3. [Get Started](#get-started)
+4. [Get a Fresh Project](#get-a-fresh-project)
+5. [Learn More](#learn-more)
+
+## Objective
+reate a React Native app using Expo Router to understand different navigation techniques including link creation, dynamic routing, push and replace navigation, and programmatic navigation.
+
+## Instruction
+
+1. Setup the Project
+
+- Initialize a new Expo project
+- Install Expo Router by following this guide https://docs.expo.dev/router/installation/
+
+2. Create Basic Pages
+
+- Create the following files in your project directory for different pages:
+ - HomePage.js
+ - AboutPage.js
+ - UserProfilePage.js (this will use dynamic routing)
+- Implement a basic layout for each page using View and Text from react-native.
+
+3. Implement Navigation Links
+
+- In HomePage.js, add <Link> components that navigate to AboutPage and UserProfilePage.
+
+4. Dynamic Routing in UserProfilePage.js
+
+- Handle dynamic ID from the URL.
+- Display the user ID on the page.
+
+5. Implement Push and Replace Navigation
+
+- In AboutPage.js, add options to navigate back to the HomePage using both push and replace methods.
 
 ## Get started
+
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 1. Install dependencies
 
@@ -42,11 +81,3 @@ To learn more about developing your project with Expo, look at the following res
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-# AD340-Assignment-NavigationExpoRouter
-reate a React Native app using Expo Router to understand different navigation techniques including link creation, dynamic routing, push and replace navigation, and programmatic navigation.
